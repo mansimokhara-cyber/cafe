@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bloom Café - Nourish your body with delicious, healthy cafe food. Browse our menu, get personalized health recommendations, and order online.">
+    <meta name="keywords" content="cafe, healthy food, organic, breakfast, smoothies, coffee, order online">
+    <title>Bloom Café — Nourish. Savor. Thrive.</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ============================================
+         NAVIGATION BAR - Sticky top navbar
+    ============================================= -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">Bloom<span class="logo-accent">Café</span></span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#menu" class="nav-link" data-section="menu">Menu</a></li>
+                <li><a href="#health" class="nav-link" data-section="health">Health Guide</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            
+            <!-- Cart & Mobile Toggle -->
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Open shopping cart">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle mobile menu">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION - Landing area with CTA
+    ============================================= -->
+    <section class="hero" id="home">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">
+                    <i data-lucide="leaf" class="badge-icon"></i>
+                    100% Fresh & Organic
+                </span>
+                <h1 class="hero-title">
+                    Nourish Your Body,<br>
+                    <span class="title-accent">Savor Every Bite</span>
+                </h1>
+                <p class="hero-description">
+                    At Bloom Café, we craft wholesome meals using fresh, locally-sourced ingredients. 
+                    From energizing breakfasts to nutrient-packed bowls — every dish is designed to fuel your day beautifully.
+                </p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary btn-lg">
+                        <i data-lucide="utensils"></i>
+                        Explore Menu
+                    </a>
+                    <a href="#health" class="btn btn-outline btn-lg">
+                        <i data-lucide="heart-pulse"></i>
+                        Get Recommendations
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Menu Items</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="12">0</span><span class="stat-suffix">K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="4.9">0</span><span class="stat-suffix">★</span>
+                        <span class="stat-label">Average Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="images/hero-food.png" alt="Delicious avocado toast with poached egg" class="hero-image" loading="eager">
+                    <div class="floating-card card-1">
+                        <i data-lucide="flame" class="fc-icon"></i>
+                        <div>
+                            <span class="fc-value">320</span>
+                            <span class="fc-label">Calories</span>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i data-lucide="timer" class="fc-icon"></i>
+                        <div>
+                            <span class="fc-value">15 min</span>
+                            <span class="fc-label">Prep Time</span>
+                        </div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <span class="fc-emoji">🥑</span>
+                        <div>
+                            <span class="fc-value">Healthy</span>
+                            <span class="fc-label">Organic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FEATURED SECTION - Highlighted healthy items
+    ============================================= -->
+    <section class="featured" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i data-lucide="sparkles"></i>
+                    Chef's Selection
+                </span>
+                <h2 class="section-title">Featured <span class="text-accent">Healthy</span> Picks</h2>
+                <p class="section-subtitle">Handcrafted with love, packed with nutrition — our top picks for a healthier you.</p>
+            </div>
+            <div class="featured-grid" id="featuredGrid">
+                <!-- Featured items will be dynamically rendered -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         MENU SECTION - Full menu with categories
+    ============================================= -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i data-lucide="book-open"></i>
+                    Our Menu
+                </span>
+                <h2 class="section-title">Explore Our <span class="text-accent">Delicious</span> Menu</h2>
+                <p class="section-subtitle">From breakfast favorites to healthy bowls — something for every taste and goal.</p>
+            </div>
+
+            <!-- Search & Filter Bar -->
+            <div class="menu-controls">
+                <div class="search-bar">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" id="menuSearch" placeholder="Search dishes, ingredients..." class="search-input" autocomplete="off">
+                    <button class="search-clear" id="searchClear" aria-label="Clear search">
+                        <i data-lucide="x"></i>
+                    </button>
+                </div>
+                <div class="filter-controls">
+                    <div class="filter-group">
+                        <label class="filter-label">Category</label>
+                        <div class="category-tabs" id="categoryTabs">
+                            <button class="cat-tab active" data-category="all">
+                                <i data-lucide="grid-2x2"></i> All
+                            </button>
+                            <button class="cat-tab" data-category="breakfast">
+                                <i data-lucide="sunrise"></i> Breakfast
+                            </button>
+                            <button class="cat-tab" data-category="healthy">
+                                <i data-lucide="salad"></i> Healthy Meals
+                            </button>
+                            <button class="cat-tab" data-category="snacks">
+                                <i data-lucide="cookie"></i> Snacks
+                            </button>
+                            <button class="cat-tab" data-category="drinks">
+                                <i data-lucide="cup-soda"></i> Drinks
+                            </button>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">Calories</label>
+                        <div class="calorie-filter" id="calorieFilter">
+                            <button class="cal-btn active" data-max="all">All</button>
+                            <button class="cal-btn" data-max="300">Under 300</button>
+                            <button class="cal-btn" data-max="500">Under 500</button>
+                            <button class="cal-btn" data-max="700">Under 700</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Results Info -->
+            <div class="menu-results-info" id="menuResultsInfo">
+                <span id="resultCount">Showing all items</span>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu cards rendered dynamically via JS -->
+            </div>
+
+            <!-- No Results -->
+            <div class="no-results" id="noResults" style="display:none;">
+                <i data-lucide="search-x"></i>
+                <h3>No dishes found</h3>
+                <p>Try adjusting your search or filters</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         HEALTH RECOMMENDATION SECTION
+    ============================================= -->
+    <section class="health-section" id="health">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i data-lucide="heart-pulse"></i>
+                    Personalized For You
+                </span>
+                <h2 class="section-title">Your <span class="text-accent">Health</span> Guide</h2>
+                <p class="section-subtitle">Tell us about yourself and we'll recommend the perfect meals from our menu.</p>
+            </div>
+
+            <div class="health-container">
+                <!-- Health Form -->
+                <div class="health-form-card" id="healthForm">
+                    <div class="form-header">
+                        <h3>Your Profile</h3>
+                        <p>Fill in your details for personalized recommendations</p>
+                    </div>
+                    <form id="healthFormInputs">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="userAge">
+                                    <i data-lucide="calendar"></i> Age
+                                </label>
+                                <input type="number" id="userAge" placeholder="25" min="10" max="100" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="userWeight">
+                                    <i data-lucide="weight"></i> Weight (kg)
+                                </label>
+                                <input type="number" id="userWeight" placeholder="70" min="20" max="300" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>
+                                <i data-lucide="target"></i> Fitness Goal
+                            </label>
+                            <div class="radio-group" id="fitnessGoal">
+                                <label class="radio-card">
+                                    <input type="radio" name="goal" value="weight-loss" required>
+                                    <div class="radio-content">
+                                        <span class="radio-emoji">🏃</span>
+                                        <span class="radio-label">Weight Loss</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="goal" value="muscle-gain">
+                                    <div class="radio-content">
+                                        <span class="radio-emoji">💪</span>
+                                        <span class="radio-label">Muscle Gain</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="goal" value="healthy-eating">
+                                    <div class="radio-content">
+                                        <span class="radio-emoji">🥗</span>
+                                        <span class="radio-label">Healthy Eating</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>
+                                <i data-lucide="apple"></i> Dietary Preference
+                            </label>
+                            <div class="radio-group" id="dietPref">
+                                <label class="radio-card">
+                                    <input type="radio" name="diet" value="veg" required>
+                                    <div class="radio-content">
+                                        <span class="radio-emoji">🥬</span>
+                                        <span class="radio-label">Vegetarian</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="diet" value="vegan">
+                                    <div class="radio-content">
+                                        <span class="radio-emoji">🌱</span>
+                                        <span class="radio-label">Vegan</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="diet" value="high-protein">
+                                    <div class="radio-content">
+                                        <span class="radio-emoji">🥩</span>
+                                        <span class="radio-label">High Protein</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="diet" value="low-carb">
+                                    <div class="radio-content">
+                                        <span class="radio-emoji">🥑</span>
+                                        <span class="radio-label">Low Carb</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">
+                            <i data-lucide="sparkles"></i>
+                            Get My Recommendations
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Recommendations Output -->
+                <div class="health-results" id="healthResults" style="display:none;">
+                    <div class="results-header">
+                        <h3><i data-lucide="sparkles"></i> Your Personalized Picks</h3>
+                        <button class="btn btn-outline btn-sm" id="resetHealth">
+                            <i data-lucide="refresh-cw"></i> Reset
+                        </button>
+                    </div>
+                    <div class="calorie-summary" id="calorieSummary">
+                        <!-- Calorie summary rendered dynamically -->
+                    </div>
+                    <div class="recommended-items" id="recommendedItems">
+                        <!-- Recommended items rendered dynamically -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+    ============================================= -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <img src="images/cafe-spread.png" alt="Our cafe spread" class="about-img-main" loading="lazy">
+                    <img src="images/smoothie-bowl.png" alt="Fresh smoothie bowl" class="about-img-secondary" loading="lazy">
+                </div>
+                <div class="about-content">
+                    <span class="section-badge">
+                        <i data-lucide="info"></i>
+                        Our Story
+                    </span>
+                    <h2 class="section-title">Where <span class="text-accent">Flavor</span> Meets <span class="text-accent">Wellness</span></h2>
+                    <p class="about-text">
+                        Born from a passion for wholesome living, Bloom Café is more than just a place to eat — it's a community hub for health-conscious food lovers. 
+                        Every ingredient is carefully sourced, every recipe thoughtfully crafted.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i data-lucide="leaf"></i>
+                            </div>
+                            <div>
+                                <h4>Farm to Table</h4>
+                                <p>Locally sourced, organic ingredients from trusted farms.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i data-lucide="chef-hat"></i>
+                            </div>
+                            <div>
+                                <h4>Expert Chefs</h4>
+                                <p>Culinary artists who blend nutrition with incredible taste.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i data-lucide="heart"></i>
+                            </div>
+                            <div>
+                                <h4>Made with Love</h4>
+                                <p>Every dish reflects our commitment to your well-being.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+    ============================================= -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">
+                    <i data-lucide="map-pin"></i>
+                    Visit Us
+                </span>
+                <h2 class="section-title">Get In <span class="text-accent">Touch</span></h2>
+                <p class="section-subtitle">We'd love to hear from you. Visit us or drop a message!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info-cards">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                        <h4>Location</h4>
+                        <p>123 Green Avenue, Health Lane<br>New York, NY 10001</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i data-lucide="clock"></i></div>
+                        <h4>Hours</h4>
+                        <p>Mon — Fri: 7:00 AM — 9:00 PM<br>Sat — Sun: 8:00 AM — 10:00 PM</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i data-lucide="phone"></i></div>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i data-lucide="mail"></i></div>
+                        <h4>Email</h4>
+                        <p>hello@bloomcafe.com<br>orders@bloomcafe.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+    ============================================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <span class="logo-icon">🌿</span>
+                        <span class="logo-text">Bloom<span class="logo-accent">Café</span></span>
+                    </a>
+                    <p>Nourishing your body with wholesome, delicious meals crafted with care and premium organic ingredients.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#health">Health Guide</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#menu" data-filter="breakfast">Breakfast</a></li>
+                        <li><a href="#menu" data-filter="healthy">Healthy Meals</a></li>
+                        <li><a href="#menu" data-filter="snacks">Snacks</a></li>
+                        <li><a href="#menu" data-filter="drinks">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for weekly healthy recipes and exclusive offers.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="your@email.com" required>
+                        <button type="submit" class="btn btn-primary">
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bloom Café. All rights reserved. Made with 🌿 & ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         CART SIDEBAR
+    ============================================= -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>
+                <i data-lucide="shopping-bag"></i>
+                Your Cart
+            </h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <!-- Cart items rendered dynamically -->
+            <div class="cart-empty" id="cartEmpty">
+                <i data-lucide="shopping-bag"></i>
+                <h4>Your cart is empty</h4>
+                <p>Add some delicious items from our menu!</p>
+                <a href="#menu" class="btn btn-primary" id="cartShopBtn">Browse Menu</a>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Items will be rendered here -->
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="total-price" id="totalPrice">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-lg btn-full" id="checkoutBtn">
+                <i data-lucide="credit-card"></i>
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- ============================================
+         CHECKOUT MODAL
+    ============================================= -->
+    <div class="modal-overlay" id="checkoutOverlay">
+        <div class="modal checkout-modal" id="checkoutModal">
+            <div class="modal-header">
+                <h3><i data-lucide="clipboard-list"></i> Checkout</h3>
+                <button class="modal-close" id="checkoutClose" aria-label="Close checkout">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="checkout-summary" id="checkoutSummary">
+                    <!-- Order summary rendered dynamically -->
+                </div>
+                <form class="checkout-form" id="checkoutForm">
+                    <h4>Delivery Details</h4>
+                    <div class="form-group">
+                        <label for="custName"><i data-lucide="user"></i> Full Name</label>
+                        <input type="text" id="custName" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="custPhone"><i data-lucide="phone"></i> Phone Number</label>
+                        <input type="tel" id="custPhone" placeholder="+1 (555) 123-4567" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="custAddress"><i data-lucide="map-pin"></i> Delivery Address</label>
+                        <textarea id="custAddress" rows="3" placeholder="123 Main Street, Apt 4B, New York, NY 10001" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="custNotes"><i data-lucide="message-square"></i> Special Instructions (Optional)</label>
+                        <textarea id="custNotes" rows="2" placeholder="Any allergies or special requests..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">
+                        <i data-lucide="check-circle"></i>
+                        Place Order
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+        ORDER SUCCESS MODAL
+    ============================================= -->
+    <div class="modal-overlay" id="successOverlay">
+        <div class="modal success-modal" id="successModal">
+            <div class="success-content">
+                <div class="success-icon">
+                    <i data-lucide="check-circle"></i>
+                </div>
+                <h2>Order Placed!</h2>
+                <p>Thank you for your order! We'll prepare your food with love and have it delivered fresh.</p>
+                <div class="success-order-id" id="successOrderId"></div>
+                <button class="btn btn-primary btn-lg" id="successClose">
+                    <i data-lucide="home"></i>
+                    Back to Home
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         NOTIFICATION TOAST
+    ============================================= -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i data-lucide="chevron-up"></i>
+    </button>
+
+    <!-- Chatbase Chatbot Widget -->
+    <script>
+      window.chatbaseConfig = {
+        chatbotId: "QdCTq7oHTQWHOgRd3RTXk",
+      }
+    </script>
+    <script
+      src="https://www.chatbase.co/embed.min.js"
+      id="QdCTq7oHTQWHOgRd3RTXk"
+      defer>
+    </script>
+
+    <!-- JavaScript -->
+    <script src="js/menu-data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/health.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
